@@ -52,9 +52,9 @@ Build the same source with a different `BOARD_ROLE` (`N1`, `N2`, `N3`, …). The
 -DBOARD_ROLE="\"N1\""
 ```
 
-## Known issue
+## Limitations
 
-- With **8 phones connected, advertising stops** (the controller runs out of activity slots). This is expected: disconnect one phone to pair another.
+- The ESP32 controller has a fixed number of connection/activity slots. Once **8 phones are connected**, advertising stops and no additional phone can be paired until one disconnects.
 
 ## Third-party components
 
